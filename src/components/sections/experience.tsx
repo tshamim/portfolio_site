@@ -4,7 +4,7 @@ export default function Experience() {
   return (
     <section id="experience" className="border-t border-white/10">
       <div className="container">
-        <div className="mx-auto max-w-5xl py-20">
+        <div className="mx-auto max-w-6xl py-20">
           <h2 className="text-2xl md:text-3xl font-semibold">Experience</h2>
           <p className="mt-3 text-neutral-300/90">
             A sample of the teams I have helped scale through design systems, quick iteration,

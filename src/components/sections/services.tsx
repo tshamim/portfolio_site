@@ -4,7 +4,7 @@ export default function Services() {
   return (
     <section id="services" className="border-t border-white/10">
       <div className="container">
-        <div className="mx-auto max-w-5xl py-20">
+        <div className="mx-auto max-w-6xl py-20">
           <h2 className="text-2xl md:text-3xl font-semibold">Services</h2>
           <p className="mt-3 text-neutral-300/90">
             From product vision to growth, I plug in where you need the most leverage.
